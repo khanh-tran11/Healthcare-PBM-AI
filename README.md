@@ -3,7 +3,7 @@
 An agentic RAG system on **IBM watsonx.ai**, built with **IBM Bob**. A user pastes a message they received on Zalo or Facebook, written in everyday folk language. The system returns a verdict card (**True / False / Misleading / Not enough evidence**) with a two-sentence explanation in plain Vietnamese, a Ministry of Health / WHO source, and a polite message younger relatives can forward to their parents.
 
 ## Problem
-- Middle-aged and older adults are the main victims of health misinformation in Vietnam. A man of nearly 70 refused hospital care to follow a "7-day fasting and sunbathing cure" for suspected cancer; a 69-year-old woman ended up in a wheelchair after years of a "family remedy" laced with corticosteroids (VietNamNet, July–August 2025).
+- Middle-aged and older adults are the main victims of health misinformation in Vietnam. A nearly 70-year-old mother refused hospital care to follow a "7-day fasting and sunbathing cure" for suspected cancer ([VietNamNet](https://vietnamnet.vn/en/trusting-in-unverified-folk-remedies-elderly-lose-money-and-health-2429909.html)); a 69-year-old woman ended up in a wheelchair after years of a "family remedy" laced with corticosteroids ([VietNamNet](https://vietnamnet.vn/en/elderly-spend-millions-on-unverified-online-medicines-risking-health-2426530.html)).
 - Older users share fake news more: 11% of users over 65 vs 3% of users aged 18–29 (Guess, Nagler & Tucker, *Science Advances*, 2019).
 - Younger relatives rarely push back: only 16.2% of young Vietnamese act to stop fake news (*Scientific Reports*, 2025).
 
